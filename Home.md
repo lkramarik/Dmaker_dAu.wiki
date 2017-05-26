@@ -1,6 +1,6 @@
 ### Cuts to be set and currently set:
-vz = 6.0
-vzVpdVz = 3.0
+ >vz = 6.0
+ >vzVpdVz = 3.0
 
 nHitsFit = 15
 nSigmaPion = 3
