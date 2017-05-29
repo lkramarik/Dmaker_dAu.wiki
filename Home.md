@@ -2,8 +2,9 @@
 ### dAu200_production_2016  (P17ib)
 Number of events: 369 688 099
 
-Number of files: 53 884
+Number of files: st_physics: 53 884, st_physics_adc: 6 728
 
+Out of HPSS: st_physics + st_physics_adc: 10 945, that is 41 000 000 of events
 
 
 ## Cuts to be set and currently set:
