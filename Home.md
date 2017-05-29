@@ -1,4 +1,11 @@
-### Cuts to be set and currently set:
+##Datasets:
+##dAu200_production_2016  (P17ib)
+Number of events: 369 688 099
+Number of files: 53 884
+
+
+
+## Cuts to be set and currently set:
  vz = 6.0
 
  vzVpdVz = 3.0
