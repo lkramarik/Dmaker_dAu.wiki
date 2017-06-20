@@ -18,7 +18,7 @@ nSigmaPion = 3
 
 nSigmaKaon = 2.5
 
-cosTheta = 0.5 - minimum
+cosTheta = 0.4 - minimum
 
 dcaDaughters = 0.02 - maximum
 
@@ -58,3 +58,10 @@ highMult-VPD-5 //530101
 
 highMult2-VPD-5 //530102
 
+## My data-paths (runlists)
+
+Analyzed Set 01: 00 (4400 files), 03, NFS
+
+Analyzed Set 02: 01, 02
+
+Total analyzed files, for Set 01 + Set 02:  44 000
