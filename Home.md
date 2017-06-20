@@ -18,12 +18,26 @@ nSigmaPion = 3
 
 nSigmaKaon = 2.5
 
-cosTheta = 0 - minimum
+cosTheta = 0.5 - minimum
 
 dcaDaughters = 0.02 - maximum
 
 decayLength = 0.003 - minimum
 
-minMass = 1.6
+minMass = 0.6
 
-maxMass = 2.1
+maxMass = 2.6
+
+## Triggers:
+
+#Set 01:
+VPD-5 //3
+BHT1-VPD-10 //15
+BHT2-VPD-30 //16
+VPD-5 //530003
+BHT1-VPD-10 //530201
+BHT2-VPD-30 //530202 
+BHT3 //530213
+
+#Set 02:
+Set 01 +
