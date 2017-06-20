@@ -30,7 +30,7 @@ maxMass = 2.6
 
 ## Triggers:
 
-# Set 01:
+### Set 01:
 
 VPD-5 //3
 
@@ -46,7 +46,7 @@ BHT2-VPD-30 //530202
 
 BHT3 //530213
 
-# Set 02:
+### Set 02:
 
 Set 01 +
 
