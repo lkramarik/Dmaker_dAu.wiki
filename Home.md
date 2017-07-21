@@ -65,3 +65,20 @@ Analyzed Set 01: 00 (4400 files), 03, NFS
 Analyzed Set 02: 01, 02
 
 Total analyzed files, for Set 01 + Set 02:  44 000
+
+
+##LOG
+
+**20.7.2017**
+
+Skusil som pustit na _runs_path_05_ bez cutov, ktore suvisia s polohou PV - tj. viac otvorit cuty na vzdialenosti (pion a kaon DCA, D decay length). 
+Bez signalu, nieco zvlastne okolo 1.82 GeV.
+
+**21.7.2017**
+
+Zmena v StPicoDpmAnaMaker - zakomentovanie:
+`//        if( !mHFCuts->isHybridTOFHadron(kaon, mHFCuts->getTofBetaBase(kaon), StHFCuts::kKaon) ) continue;`
+Pustene opat na _runs_path_05_, s rovnakymi cutmi ako 20.7.2017. Nic....
+Zakomentovanie sposobilu zmenu najdenych kandidatov v ntp o 2.5%, po cutoch na signal ziadna zmena.
+
+
