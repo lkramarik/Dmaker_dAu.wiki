@@ -81,4 +81,8 @@ Zmena v StPicoDpmAnaMaker - zakomentovanie:
 Pustene opat na _runs_path_05_, s rovnakymi cutmi ako 20.7.2017. Nic....
 Zakomentovanie sposobilu zmenu najdenych kandidatov v ntp o 2.5%, po cutoch na signal ziadna zmena.
 
+Pridanie `D_mass_US` a `D_mass_LS` do NTuples z StPicoDpmAnaMaker.cxx.
+Uprava float `cosThetaMin = 0.99` - nema zmysel mat tam volnejsi cut, je to len ZZE.
+
+
 
