@@ -66,8 +66,8 @@ Analyzed Set 02: 01, 02
 
 Total analyzed files, for Set 01 + Set 02:  44 000
 
+## LOG
 
-###LOG
 
 **20.7.2017**
 
