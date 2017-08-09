@@ -84,5 +84,14 @@ Zakomentovanie sposobilu zmenu najdenych kandidatov v ntp o 2.5%, po cutoch na s
 Pridanie `D_mass_US` a `D_mass_LS` do NTuples z StPicoDpmAnaMaker.cxx.
 Uprava float `cosThetaMin = 0.99` - nema zmysel mat tam volnejsi cut, je to len ZZE.
 
+**9.8.2017**
+
+Povolene vsetky cuty, aby bolo co najviac parov - `ntp_03082017.root`.
+
+Potom porovnanie D0 makera z povodneho kodu a Dpm makera. `StKaonPion` vs. `StHFPair`:
+- je to to iste, az na to, ze v StHFPair je moznost volby `bool const useStraightLine`
+- v StKaonPion sa pouziva automaticky `kTRUE`, to iste som nastavil v `StPicoDpmAnaMaker`
+- vdaka tomu zvysenie statistiky parov o priblizne 25% :+1: 
+
 
 
