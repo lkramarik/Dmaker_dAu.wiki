@@ -18,11 +18,11 @@ nSigmaPion = 3
 
 nSigmaKaon = 2.5
 
-cosTheta = 0.4 - minimum
+cosTheta = 0.5 - minimum
 
-dcaDaughters = 0.02 - maximum
+dcaDaughters = 0.00 - maximum
 
-decayLength = 0.003 - minimum
+decayLength = 9999999 - minimum
 
 minMass = 0.6
 
