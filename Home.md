@@ -43,13 +43,27 @@ maxMass = 2.6
 
 ### Set 01:
 
+ZDC-VPD-5 //2
+
 VPD-5 //3
+
+highMult-VPD-5 //6
+
+highMult2-VPD-5 //7
 
 BHT1-VPD-10 //15
 
 BHT2-VPD-30 //16
 
+BHT3 //17
+
+ZDC-VPD-5 //530002
+
 VPD-5 //530003
+
+highMult-VPD-5 //530101
+
+highMult2-VPD-5 //530102
 
 BHT1-VPD-10 //530201
 
@@ -57,17 +71,6 @@ BHT2-VPD-30 //530202
 
 BHT3 //530213
 
-### Set 02:
-
-Set 01 +
-
-highMult-VPD-5 //6
-
-highMult2-VPD-5 //7
-
-highMult-VPD-5 //530101
-
-highMult2-VPD-5 //530102
 
 ## My data-paths (runlists)
 
