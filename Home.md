@@ -82,7 +82,7 @@ Total analyzed files, for Set 01 + Set 02:  44 000
 **10.10.2017**
 Spracovanie P17id:
 34 000 rozdelenych po 5 000, od 0 po runs_filename_local_P17id_full_xrootd_6.
-NTuples mam zo setov: 1
+NTuples mam zo setov: 0,1
 
 **20.7.2017**
 
