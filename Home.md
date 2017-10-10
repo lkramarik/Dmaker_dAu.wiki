@@ -1,13 +1,24 @@
 ## Datasets:
-### dAu200_production_2016  (P17ib)
+### dAu200_production_2016  P17ib
 Number of events: 369 688 099
 
 Number of files: st_physics: 53 884, st_physics_adc: 6 728
 
 Out of HPSS: st_physics + st_physics_adc: 10 945, that is 41 000 000 of events
 
+### dAu200_production_2016  P17id
+Number of events: in production, till now: 238 057 858
+
+Number of files: st_physics: -, st_physics_adc: -
+
+Out of HPSS: st_physics + st_physics_adc: 32 526 files (all of them on "local" nodes)
+
+
+
+
 
 ## Cuts to be set and currently set:
+Cuts are set as wide as possible.
  vz = 6.0
 
  vzVpdVz = 3.0
@@ -68,6 +79,10 @@ Total analyzed files, for Set 01 + Set 02:  44 000
 
 ## LOG
 
+**10.10.2017**
+Spracovanie P17id:
+34 000 rozdelenych po 5 000, od 0 po runs_filename_local_P17id_full_xrootd_6.
+NTuples mam zo setov: 1
 
 **20.7.2017**
 
