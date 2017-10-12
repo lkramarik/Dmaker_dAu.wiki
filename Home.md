@@ -37,13 +37,13 @@ nSigmaPion = 3
 
 nSigmaKaon = 2.5
 
-'hfCuts->setCutTOFDeltaOneOverBeta(0.05, StHFCuts::kKaon); // v podstate 5 sigma; nastavene = f * (sigmaTOF), sigma TOF je 0.013'
+`hfCuts->setCutTOFDeltaOneOverBeta(0.05, StHFCuts::kKaon); // v podstate 5 sigma; nastavene = f * (sigmaTOF), sigma TOF je 0.013`
 
-'hfCuts->setCutPtotRangeHybridTOF(0.2,50.0,StHFCuts::kKaon);'
+`hfCuts->setCutPtotRangeHybridTOF(0.2,50.0,StHFCuts::kKaon);`
 
-'hfCuts->setCutTOFDeltaOneOverBeta(0.06, StHFCuts::kPion); // v podstate 6 sigma'
+`hfCuts->setCutTOFDeltaOneOverBeta(0.06, StHFCuts::kPion); // v podstate 6 sigma`
 
-'hfCuts->setCutPtotRangeHybridTOF(0.2,50.0,StHFCuts::kPion);'
+`hfCuts->setCutPtotRangeHybridTOF(0.2,50.0,StHFCuts::kPion);`
 
 cosTheta = 0.5 - minimum
 
