@@ -6,12 +6,20 @@ Number of files: st_physics: 53 884, st_physics_adc: 6 728
 
 Out of HPSS: st_physics + st_physics_adc: 10 945, that is 41 000 000 of events
 
+Number of events in analysed files: 124 000 000
+
+Events after cuts on event (trigger, vz, vzvpd):  78 000 000
+
 ### dAu200_production_2016  P17id
 Number of events: in production, till now: 238 057 858
 
-Number of files: st_physics: -, st_physics_adc: -
+Number of files: st_physics: -, st_physics_adc: -, total: 32 756 - all of them analysed
 
 Out of HPSS: st_physics + st_physics_adc: 32 526 files (all of them on "local" nodes)
+
+Number of events in analysed files: 174 000 000
+
+Events after cuts on event (trigger, vz, vzvpd):  112 000 000
 
 
 
