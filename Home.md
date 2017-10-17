@@ -21,6 +21,15 @@ Number of events in analysed files: 174 000 000
 
 Events after cuts on event (trigger, vz, vzvpd):  112 000 000
 
+## starRoot version
+
+Working on: SL17b, SL17d
+
+starRoot version is set in:
+
+`StRoot/macros/runPicoDpmAnaMaker.C`
+
+`starSubmit/submitPicoHFMaker.csh`
 
 
 
