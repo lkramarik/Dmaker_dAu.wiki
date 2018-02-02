@@ -99,42 +99,13 @@ BHT3 //`530213`
 
 ## My data-paths (runlists)
 
-Analyzed Set 01: 00 (4400 files), 03, NFS
 
-Analyzed Set 02: 01, 02
-
-Total analyzed files, for Set 01 + Set 02:  44 000
 
 ## LOG
 
-**10.10.2017**
-Spracovanie P17id:
-34 000 rozdelenych po 5 000, od 0 po runs_filename_local_P17id_full_xrootd_6.
-NTuples mam zo setov: 0,1,2,3,4,5,6 => trigger Set 01
 
-**20.7.2017**
-
-Skusil som pustit na _runs_path_05_ bez cutov, ktore suvisia s polohou PV - tj. viac otvorit cuty na vzdialenosti (pion a kaon DCA, D decay length). 
-Bez signalu, nieco zvlastne okolo 1.82 GeV.
-
-**21.7.2017**
-
-Zmena v StPicoDpmAnaMaker - zakomentovanie:
-`//        if( !mHFCuts->isHybridTOFHadron(kaon, mHFCuts->getTofBetaBase(kaon), StHFCuts::kKaon) ) continue;`
-Pustene opat na _runs_path_05_, s rovnakymi cutmi ako 20.7.2017. Nic....
-Zakomentovanie sposobilu zmenu najdenych kandidatov v ntp o 2.5%, po cutoch na signal ziadna zmena.
-
-Pridanie `D_mass_US` a `D_mass_LS` do NTuples z StPicoDpmAnaMaker.cxx.
-Uprava float `cosThetaMin = 0.99` - nema zmysel mat tam volnejsi cut, je to len ZZE.
-
-**9.8.2017**
-
-Povolene vsetky cuty, aby bolo co najviac parov - `ntp_03082017.root`.
-
-Potom porovnanie D0 makera z povodneho kodu a Dpm makera. `StKaonPion` vs. `StHFPair`:
-- je to to iste, az na to, ze v StHFPair je moznost volby `bool const useStraightLine`
-- v StKaonPion sa pouziva automaticky `kTRUE`, to iste som nastavil v `StPicoDpmAnaMaker`
-- vdaka tomu zvysenie statistiky parov o priblizne 25% :+1: 
+**2.2.2018**
+Zakomentovane a stane sa nepouzivanym StHFEvent. Ten uklada pole SV a pod., pre mna nepotrebne a nepouzivam to v poslednej verzii.
 
 
 
