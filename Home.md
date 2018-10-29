@@ -97,6 +97,12 @@ BHT2-VPD-30 //`530202`
 BHT3 //`530213`
 
 
+### Set 02:
+
+VPD-5 //`530003`
+
+The only that is used currently. Minimum bias trigger.
+
 ## My data-paths (runlists)
 
 
@@ -104,8 +110,6 @@ BHT3 //`530213`
 ## LOG
 
 
-**2.2.2018**
-Zakomentovane a stane sa nepouzivanym StHFEvent. Ten uklada pole SV a pod., pre mna nepotrebne a nepouzivam to v poslednej verzii.
 
 
 
