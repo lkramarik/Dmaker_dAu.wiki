@@ -1,5 +1,19 @@
 ## Datasets:
+
+
+### dAu200_production_2016  P17id
+Number of events: ~ 350 M
+
+Number of files: st_physics: -, st_physics_adc: -, total: ~52 k
+
+Number of events in analysed files: 174 000 000
+
+Events after cuts on event (trigger, vz, vzvpd):  112 000 000
+
 ### dAu200_production_2016  P17ib
+
+This production is currently unused and out-dated, mainly due older PV fitting method.
+
 Number of events: 369 688 099
 
 Number of files: st_physics: 53 884, st_physics_adc: 6 728
@@ -10,24 +24,13 @@ Number of events in analysed files: 170 000 000
 
 Events after cuts on event (trigger, vz, vzvpd):  110 000 000
 
-### dAu200_production_2016  P17id
-Number of events: in production, till now: 238 057 858
-
-Number of files: st_physics: -, st_physics_adc: -, total: 32 756 - all of them analysed
-
-Out of HPSS: st_physics + st_physics_adc: 32 526 files (all of them on "local" nodes)
-
-Number of events in analysed files: 174 000 000
-
-Events after cuts on event (trigger, vz, vzvpd):  112 000 000
-
 ## starRoot version
 
-Working on: SL17b, SL17d
+Working on: SL17b, **SL17d**
 
 starRoot version is set in:
 
-`StRoot/macros/runPicoDpmAnaMaker.C`
+`StRoot/macros/runPicoD0AnaMaker.C`
 
 `starSubmit/submitPicoHFMaker.csh`
 
