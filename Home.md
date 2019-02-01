@@ -1,7 +1,7 @@
 ## Datasets:
 
 
-### dAu200_production_2016  P17id
+### dAu200_production_2016  P17id SL18f
 Number of events: ~ 350 M
 
 Number of files: st_physics: -, st_physics_adc: -, total: ~52 k
@@ -10,68 +10,22 @@ Number of events in analysed files: 174 000 000
 
 Events after cuts on event (trigger, vz, vzvpd):  112 000 000
 
-### dAu200_production_2016  P17ib
-
-This production is currently unused and out-dated, mainly due older PV fitting method.
-
-Number of events: 369 688 099
-
-Number of files: st_physics: 53 884, st_physics_adc: 6 728
-
-Out of HPSS: st_physics + st_physics_adc: 10 945, that is 41 000 000 of events
-
-Number of events in analysed files: 170 000 000
-
-Events after cuts on event (trigger, vz, vzvpd):  110 000 000
-
 ## starRoot version
 
-Working on: SL17b, **SL17d**
+Working (at least) on: SL18f, SL18h
 
 starRoot version is set in:
 
 `starSubmit/submitPicoHFMaker.xml`
 
-`StRoot/macros/runPicoD0AnaMaker.C`
+`StRoot/macros/runPico**.C`
 
 or other run*.C files in here.
 
 
-## Cuts to be set and currently set:
-Cuts are set as wide as possible.
-vz = 6.0
-
-vzVpdVz = 3.0
-
-nHitsFit = 15
-
-nSigmaPion = 3
-
-nSigmaKaon = 2.5
-
-`hfCuts->setCutTOFDeltaOneOverBeta(0.05, StHFCuts::kKaon); // v podstate 5 sigma; nastavene = f * (sigmaTOF), sigma TOF je 0.013`
-
-`hfCuts->setCutPtotRangeHybridTOF(0.2,50.0,StHFCuts::kKaon);`
-
-`hfCuts->setCutTOFDeltaOneOverBeta(0.06, StHFCuts::kPion); // v podstate 6 sigma`
-
-`hfCuts->setCutPtotRangeHybridTOF(0.2,50.0,StHFCuts::kPion);`
-
-cosTheta = 0.5 - minimum
-
-dcaDaughters = 0.00 - maximum
-
-decayLength = 9999999 - minimum
-
-minMass = 0.6
-
-maxMass = 2.6
-
 ## Triggers:
 
-VPD-5 //`530003`
-
-The only that is used currently. Minimum bias trigger.
+Minimum-bias trigger: VPD-5 //`530003`
 
 ## My data-paths (runlists)
 
